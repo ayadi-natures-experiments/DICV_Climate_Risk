@@ -1,0 +1,282 @@
+/* =========================================================
+   Snowkap — components/bundle.css
+   Made from colors_and_type.css: every colour, spacing, radius, shadow and
+   font-family value now lives in tokens.json (compiled to tokens.css, loaded
+   before this file). What stays here: the font import, the type-scale and
+   motion variables, base element styles and the component classes.
+   Source of truth: SNOWKAP BRAND GUIDELINES (2025), uploaded PDF
+   ========================================================= */
+
+/* ---------- Fonts ----------
+   PRIMARY (per brand guidelines pg 16-17):
+     "Neue Haas Grotesk Text Pro" — paid Linotype / commercial license required.
+     Drop .woff2 into /fonts and add an @font-face block above this import.
+   FALLBACKS (also explicitly named in the guidelines):
+     "Trebuchet MS"  → system font, no download needed
+     "Open Sans"     → Google Fonts (free) — loaded below
+*/
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* Trebuchet MS is system-resident on all major OSes — declare local() only, no download. */
+@font-face {
+  font-family: 'Trebuchet MS';
+  src: local('Trebuchet MS'), local('TrebuchetMS');
+  font-weight: 400 700; font-style: normal; font-display: swap;
+}
+
+/* Uncomment & point at real files once Neue Haas Grotesk Text Pro is licensed:
+@font-face {
+  font-family: 'Neue Haas Grotesk Text Pro';
+  src: url('fonts/NeueHaasGroteskTextPro-Roman.woff2') format('woff2');
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'Neue Haas Grotesk Text Pro';
+  src: url('fonts/NeueHaasGroteskTextPro-Medium.woff2') format('woff2');
+  font-weight: 500; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'Neue Haas Grotesk Text Pro';
+  src: url('fonts/NeueHaasGroteskTextPro-Bold.woff2') format('woff2');
+  font-weight: 700; font-style: normal; font-display: swap;
+}
+*/
+
+:root {
+  /* =====================================================
+     PRIMARY BRAND PALETTE — guidelines pg 10
+     "Only the recommended values may be used in our branded collaterals."
+     ===================================================== */
+
+  /* Tints/shades derived from the four primaries — for hover / borders only */
+
+
+
+  /* =====================================================
+     PRODUCT-UI EXTENDED PALETTE
+     ⚠️ NOT in the official 4-color brand book.
+     Required for in-product surfaces (charts, status pills, selected states).
+     Treat as functional/UI tokens only — do NOT use on marketing collateral.
+     Sampled from product screenshots on snowkap.com (Aug 2025).
+     ===================================================== */
+
+  /* Data-viz palette (from emissions donut on snowkap.com) */
+
+  /* =====================================================
+     SEMANTIC ALIASES
+     ===================================================== */
+
+
+
+
+
+  /* =====================================================
+     TYPE
+     ===================================================== */
+
+  /* Type scale — follows the brand's modernist, condensed-feel hierarchy.
+     Display = the "SIGNAL" headline style seen in posters & decks. */
+  --fs-display:   88px;   --lh-display:   0.96; /* @kind font */
+  --fs-h1:        56px;   --lh-h1:        1.02; /* @kind font */
+  --fs-h2:        40px;   --lh-h2:        1.08; /* @kind font */
+  --fs-h3:        28px;   --lh-h3:        1.18; /* @kind font */
+  --fs-h4:        22px;   --lh-h4:        1.24; /* @kind font */
+  --fs-h5:        18px;   --lh-h5:        1.32; /* @kind font */
+  --fs-body:      16px;   --lh-body:      1.55; /* @kind font */
+  --fs-body-sm:   14px;   --lh-body-sm:   1.5; /* @kind font */
+  --fs-caption:   13px;   --lh-caption:   1.4; /* @kind font */
+  --fs-overline:  12px;   --lh-overline:  1.3; /* @kind font */
+
+  --fw-light:    300; /* @kind font */
+  --fw-regular:  400; /* @kind font */
+  --fw-medium:   500; /* @kind font */
+  --fw-semi:     600; /* @kind font */
+  --fw-bold:     700; /* @kind font */
+  --fw-black:    800; /* @kind font */
+
+  --tracking-tight:    -0.025em; /* @kind font */
+  --tracking-snug:     -0.01em; /* @kind font */
+  --tracking-normal:   0; /* @kind font */
+  --tracking-wide:     0.04em; /* @kind font */
+  --tracking-overline: 0.16em;   /* @kind font */ /* wide caps eyebrows */
+
+  /* =====================================================
+     RADII — Snowkap uses MOSTLY SQUARE / very subtle rounding
+     The brand is precise, modernist; pill capsules only for product status pills.
+     ===================================================== */
+
+  /* =====================================================
+     SHADOWS — restrained; brand avoids drop-shadow aesthetic
+     ===================================================== */
+
+  /* =====================================================
+     SPACING
+     ===================================================== */
+
+  /* Layout */
+
+  /* Hairline rule weights per guidelines pg 33 */
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1); /* @kind other */
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1); /* @kind other */
+  --dur-1: 120ms; /* @kind other */
+  --dur-2: 200ms; /* @kind other */
+  --dur-3: 320ms; /* @kind other */
+}
+
+/* =====================================================
+   BASE ELEMENT STYLES
+   ===================================================== */
+html, body {
+  font-family: var(--font-sans);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--fg-1);
+  background: var(--bg-page);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: var(--font-display);
+  color: var(--fg-1);
+  font-weight: var(--fw-bold);
+  letter-spacing: var(--tracking-tight);
+  margin: 0;
+  text-wrap: balance;
+}
+
+h1 { font-size: var(--fs-h1); line-height: var(--lh-h1); }
+h2 { font-size: var(--fs-h2); line-height: var(--lh-h2); }
+h3 { font-size: var(--fs-h3); line-height: var(--lh-h3); letter-spacing: var(--tracking-snug); }
+h4 { font-size: var(--fs-h4); line-height: var(--lh-h4); letter-spacing: var(--tracking-snug); font-weight: var(--fw-semi); }
+h5 { font-size: var(--fs-h5); line-height: var(--lh-h5); font-weight: var(--fw-semi); letter-spacing: 0; }
+
+p   { margin: 0; line-height: var(--lh-body); color: var(--fg-2); text-wrap: pretty; }
+
+a   { color: var(--fg-link); text-decoration: none; transition: opacity var(--dur-1) var(--ease-out); }
+a:hover { opacity: 0.72; }
+
+small, .caption {
+  font-size: var(--fs-caption);
+  line-height: var(--lh-caption);
+  color: var(--fg-3);
+}
+
+/* The signature wide-tracked ALL CAPS eyebrow — used everywhere in the brand */
+.overline,
+.eyebrow {
+  font-size: var(--fs-overline);
+  line-height: var(--lh-overline);
+  letter-spacing: var(--tracking-overline);
+  text-transform: uppercase;
+  font-weight: var(--fw-bold);
+  color: var(--fg-1);
+}
+
+/* The signature "SNOWKAP" treatment — caps, bold, with the NOW span highlighted.
+   Use <span class="sk-now"> NOW </span> around the middle letters for the "NOW" emphasis. */
+.sk-logotype {
+  font-family: var(--font-display);
+  font-weight: var(--fw-black);
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  color: var(--sk-dark);
+}
+.sk-logotype .sk-now,
+.sk-now { color: var(--sk-orange); }
+
+code, kbd, samp {
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+  background: var(--bg-inset);
+  padding: 0.12em 0.32em;
+  border-radius: var(--r-xs);
+}
+
+::selection { background: var(--sk-orange-100); color: var(--sk-dark); }
+
+/* =====================================================
+   COMPONENTS — lifted from the project's preview cards
+   (preview/components-*.html), values unchanged.
+   ===================================================== */
+
+/* Button */
+.sk-btn {
+  font-family: inherit; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
+  padding: 12px 22px; border-radius: 4px; cursor: pointer; transition: all 200ms cubic-bezier(0.22,1,0.36,1);
+  border: 1px solid transparent; font-size: 13px; line-height: 1;
+}
+.sk-btn-primary { background: var(--sk-orange); color: #FFF; }
+.sk-btn-primary:hover { background: var(--sk-orange-700); }
+.sk-btn-dark    { background: var(--sk-dark); color: #FFF; }
+.sk-btn-dark:hover { background: #000; }
+.sk-btn-outline { background: transparent; color: var(--sk-dark); border-color: var(--sk-dark); }
+.sk-btn-outline:hover { background: var(--sk-dark); color:#FFF; }
+.sk-btn-ghost   { background: transparent; color: var(--sk-dark); padding-left:0; padding-right:0; }
+.sk-btn-ghost:hover { color: var(--sk-orange); }
+.sk-btn-sm { padding: 8px 14px; font-size: 11px; }
+.sk-btn-disabled { background: #ECECEC; color: #B7B7B7; cursor: not-allowed; }
+
+/* Card */
+.sk-card {
+  background: #FFF;
+  border-radius: 4px;
+  padding: 20px;
+  border: 1px solid var(--sk-dark-100);
+  box-shadow: 0 6px 16px -8px rgba(34,34,34,0.14), 0 2px 4px rgba(34,34,34,0.04);
+}
+.sk-card.dark { background: var(--sk-dark); color:#FFF; border-color: #000; }
+.sk-card.dark .meta { color: rgba(255,255,255,0.6); }
+.sk-card .eyebrow { font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; color: var(--sk-dark-500); }
+.sk-card .head { font-size: 22px; font-weight: 700; letter-spacing: -0.02em; margin: 6px 0 6px; }
+.sk-card .meta { font-size: 13px; color: var(--sk-dark-500); }
+.sk-card .stat { font-size: 40px; font-weight: 800; letter-spacing: -0.03em; color: var(--sk-orange); line-height: 1; margin: 6px 0; }
+.sk-card .stat-label { font-size: 12px; color: var(--sk-dark-500); }
+
+/* Form inputs */
+.sk-field { display: block; }
+.sk-field .lbl-text { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 700; color: var(--sk-dark); margin-bottom: 6px; display: block; }
+.sk-input, .sk-select, .sk-textarea {
+  width: 100%; box-sizing: border-box;
+  padding: 11px 14px;
+  border: 1px solid var(--sk-dark-200);
+  border-radius: 4px;
+  background: var(--sk-white);
+  font: 14px var(--font-sans);
+  color: var(--sk-dark);
+  transition: border-color 200ms;
+}
+.sk-input:focus, .sk-select:focus, .sk-textarea:focus {
+  outline: 2px solid rgba(223,89,0,0.28);
+  outline-offset: 0;
+  border-color: var(--sk-orange);
+}
+.sk-helper { font-size: 11px; color: var(--sk-dark-500); margin-top: 4px; }
+.sk-checkbox-row { display: flex; align-items: center; gap: 8px; padding: 4px 0; font-size: 13px; }
+.sk-checkbox-row input { accent-color: var(--sk-orange); width: 16px; height: 16px; }
+.sk-toggle {
+  width: 36px; height: 20px; border-radius: 999px; background: #D6D6D6; position: relative; cursor: pointer;
+  transition: background 200ms;
+}
+.sk-toggle::after { content:""; position:absolute; top:2px; left:2px; width:16px; height:16px; border-radius:999px; background:#FFF; transition:left 200ms; }
+.sk-toggle.on { background: #DF5900; }
+.sk-toggle.on::after { left: 18px; }
+
+/* Status pill & chip */
+.sk-pill {
+  padding: 6px 14px; border-radius: 999px; font-size: 12px; font-weight: 700; line-height: 1;
+  display: inline-flex; align-items: center; gap: 6px;
+}
+.sk-pill.uploaded { background: #58CFAB; color: #0A2233; }
+.sk-pill.partial  { background: #F5B25C; color: #4A2C04; }
+.sk-pill.failed   { background: #FBE4E3; color: #B73B3B; }
+.sk-pill.draft    { background: #ECECEC; color: #5C5C5C; }
+.sk-pill.confidence { background: #C7EFE0; color: #0A2233; }
+.sk-pill.confidence-low { background: #FDF1DE; color: #8A5B1A; }
+.sk-pill.scope    { background: #FFF; border:1px solid #D6D6D6; color: #222; }
+.sk-pill.scope.on { background: #C9E3EC; border-color:#4DA9C9; color:#0A2233; }
+.sk-pill.brand-emphasis { background: #DF5900; color:#FFF; }
+.sk-pill.brand-soft { background: #FBE0CC; color: #B14600; }
+.sk-pill .dot { width: 6px; height: 6px; border-radius: 999px; background: currentColor; opacity: 0.7; }

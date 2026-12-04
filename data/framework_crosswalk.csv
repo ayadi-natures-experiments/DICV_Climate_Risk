@@ -1,0 +1,16 @@
+card_anchor,card,E1,E2,E3,E4,E5,S1,S2,S3,S4,G1,ifrs_s2,tnfd,brsr
+#c-peers,Peers in the flood and humid-heat belt,financial,,,,,,,,,,Industry metrics (SASB Automobiles),—,Section A
+#c-heat,Heat at the plant,financial,,,,,both,,,,,Physical: chronic,—,"P3, P6"
+#c-storm,Storms stop the plant,financial,,,,,,impact,,,,Physical: acute,—,P6
+#c-water,"Water: plant, suppliers, city",,,both,,,,,impact,,,Physical: chronic,Dependency: water,"P6, P8"
+#c-land,Land and water: tanks built over,financial,,impact,impact,,,,,,,Physical: acute (amplifier),LEAP: Locate,P6
+#c-farms,Farmland and tree cover,,,,impact,,,,impact,,,—,LEAP: Locate,P6
+#c-supply,Who supplies Oragadam,financial,,,,,,both,,,financial,Physical: acute (value chain),—,P5; value chain
+#c-power,Where the belt gets its power,both,,,,,,,,,,Transition: market and policy,—,P6 (energy)
+#c-district,District exposure across India,financial,,financial,,,,impact,,,,Physical: acute and chronic,LEAP: Locate,Value chain
+#compound,Compound risk: IPCC lens and cascades,financial,,financial,impact,,,,,,,"Physical: compound, cascading",LEAP: Evaluate,P6
+#value,Levers: what adaptation buys,financial,,,,,financial,,,,,Strategy: resilience,—,"P6, P9"
+#c-dm,Double materiality,both,both,both,both,both,both,both,both,both,both,Financial side only,LEAP: Assess,P1-P9
+#register,Risk register (28 risks),financial,both,,,,both,impact,,both,financial,Risk management,—,"P1, P3, P6, P9"
+#c-pathway,"Cost of climate, 2013-2050",financial,,,,,,,,,,Anticipated effects,—,P6
+#afe,Anticipated financial effects on EBITDA,financial,,,,,,,,financial,,Current and anticipated effects,—,P6

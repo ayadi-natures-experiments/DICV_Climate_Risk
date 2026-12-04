@@ -1,0 +1,108 @@
+/* Snowkap Website Design System — generated from tokens.json */
+:root, [data-theme="light"] {
+  --sk-orange: #df5900;
+  --sk-white: #ffffff;
+  --sk-dark: #222222;
+  --sk-offwhite: #fff4e0;
+  --sk-orange-700: #b14600;
+  --sk-orange-300: #f08740;
+  --sk-orange-200: #f6b381;
+  --sk-orange-100: #fbe0cc;
+  --sk-dark-900: #0a0a0a;
+  --sk-dark-700: #3a3a3a;
+  --sk-dark-500: #5c5c5c;
+  --sk-dark-400: #8b8b8b;
+  --sk-dark-300: #b7b7b7;
+  --sk-dark-200: #d6d6d6;
+  --sk-dark-100: #ececec;
+  --sk-offwhite-300: #f2e5c9;
+  --sk-offwhite-200: #faebd0;
+  --sk-offwhite-100: #fffaef;
+  --sk-ink: #0a2233;
+  --sk-ink-600: #14405a;
+  --sk-mint: #58cfab;
+  --sk-mint-700: #2eb28f;
+  --sk-mint-100: #e4f7ef;
+  --sk-violet: #9b8ad8;
+  --sk-violet-100: #ece7f8;
+  --sk-sky: #4da9c9;
+  --sk-sky-200: #c9e3ec;
+  --sk-sky-100: #e6f1f6;
+  --sk-amber: #f5b25c;
+  --sk-amber-100: #fdf1de;
+  --sk-red: #d34b4b;
+  --sk-red-100: #fbe4e3;
+  --sk-data-energy: #c77b7b;
+  --sk-data-transport: #f5b59b;
+  --sk-data-material: #7c5c7c;
+  --sk-data-waste: #82cba9;
+  --sk-data-other: #9b8ad8;
+  --fg-1: var(--sk-dark);
+  --fg-2: var(--sk-dark-700);
+  --fg-3: var(--sk-dark-500);
+  --fg-mute: var(--sk-dark-400);
+  --fg-onbrand: var(--sk-white);
+  --fg-onorange: var(--sk-white);
+  --fg-link: var(--sk-orange);
+  --fg-link-dark: var(--sk-orange-300);
+  --bg-page: var(--sk-white);
+  --bg-warm: var(--sk-offwhite);
+  --bg-dark: var(--sk-dark);
+  --bg-surface: var(--sk-white);
+  --bg-inset: var(--sk-offwhite);
+  --border: var(--sk-dark-100);
+  --border-strong: var(--sk-dark-200);
+  --accent: var(--sk-orange);
+  --accent-strong: var(--sk-orange-700);
+  --success: var(--sk-mint);
+  --success-bg: var(--sk-mint-100);
+  --warning: var(--sk-amber);
+  --warning-bg: var(--sk-amber-100);
+  --danger: var(--sk-red);
+  --danger-bg: var(--sk-red-100);
+  --info: var(--sk-sky);
+  --info-bg: var(--sk-sky-100);
+  --sh-1: 0 1px 2px rgba(34,34,34,0.06);
+  --sh-2: 0 6px 16px -8px rgba(34,34,34,0.14), 0 2px 4px rgba(34,34,34,0.04);
+  --sh-3: 0 18px 40px -16px rgba(34,34,34,0.18), 0 4px 8px rgba(34,34,34,0.06);
+  --sh-pop: 0 24px 60px -24px rgba(34,34,34,0.32);
+}
+:root {
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+  --sp-8: 64px;
+  --sp-9: 96px;
+  --sp-10: 128px;
+  --container: 1200px;
+  --container-wide: 1320px;
+  --nav-h: 72px;
+  --grid-gutter: 24px;
+  --rule-1: 1px;
+  --rule-2: 2px;
+  --r-none: 0;
+  --r-xs: 2px;
+  --r-sm: 4px;
+  --r-md: 8px;
+  --r-lg: 12px;
+  --r-pill: 999px;
+  --r-card: 4px;
+  --font-sans: "Trebuchet MS", "Open Sans", system-ui, -apple-system, sans-serif;
+  --font-display: "Trebuchet MS", "Open Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+.display { font-family: var(--font-display); font-size: 88px; line-height: 0.96; font-weight: 700; letter-spacing: -0.025em; }
+.h1 { font-family: var(--font-display); font-size: 56px; line-height: 1.02; font-weight: 700; letter-spacing: -0.025em; }
+.h2 { font-family: var(--font-display); font-size: 40px; line-height: 1.08; font-weight: 700; letter-spacing: -0.025em; }
+.h3 { font-family: var(--font-display); font-size: 28px; line-height: 1.18; font-weight: 700; letter-spacing: -0.01em; }
+.h4 { font-family: var(--font-display); font-size: 22px; line-height: 1.24; font-weight: 600; letter-spacing: -0.01em; }
+.h5 { font-family: var(--font-display); font-size: 18px; line-height: 1.32; font-weight: 600; letter-spacing: 0; }
+.body { font-family: var(--font-sans); font-size: 16px; line-height: 1.55; font-weight: 400; }
+.body-sm { font-family: var(--font-sans); font-size: 14px; line-height: 1.5; font-weight: 400; }
+.caption { font-family: var(--font-sans); font-size: 13px; line-height: 1.4; font-weight: 400; }
+.overline { font-family: var(--font-sans); font-size: 12px; line-height: 1.3; font-weight: 700; letter-spacing: 0.16em; }
+.code { font-family: var(--font-mono); font-size: 0.92em; line-height: 1.4; font-weight: 400; }

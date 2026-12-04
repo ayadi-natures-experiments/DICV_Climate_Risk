@@ -1,0 +1,5 @@
+period,heat_avg,heat_severe,heat_adapted,capacity_lost_pct,hours_lost_per_worker
+today,20.94,32.16,6.28,2.261,108.5
+2030s,24.72,37.74,7.42,2.671,128.2
+2040s,28.31,42.64,8.49,3.059,146.8
+2050,30.11,45.25,9.03,3.254,156.2

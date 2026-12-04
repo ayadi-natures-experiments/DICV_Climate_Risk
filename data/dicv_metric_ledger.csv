@@ -1,0 +1,333 @@
+metric_id,metric,dimension,period,value,unit,boundary,completeness
+EN30,Total energy consumption,Total,CY2024,52918.881,MWh,Own operations,1.0
+EN13,Energy consumption from fossil sources,Total,CY2024,21324.199,MWh,Own operations,1.0
+EN14,Energy consumption from nuclear sources,Total,CY2024,0.0,MWh,Own operations,1.0
+EN22,Energy consumption from renewable sources,Total,CY2024,31594.682,MWh,Own operations,1.0
+EN05,Fuel consumption from coal and coal products,Total,CY2024,0.0,MWh,Own operations,1.0
+EN10,Fuel consumption from crude oil and petroleum products,Total,CY2024,19463.109,MWh,Own operations,1.0
+EN10,Fuel consumption from crude oil and petroleum products,Stationary diesel,CY2024,8604.68,MWh,Own operations,1.0
+EN10,Fuel consumption from crude oil and petroleum products,Mobile diesel and gasoline,CY2024,2592.105,MWh,Own operations,1.0
+EN10,Fuel consumption from crude oil and petroleum products,Propane,CY2024,8266.324,MWh,Own operations,1.0
+EN07,Fuel consumption from natural gas,Total,CY2024,0.0,MWh,Own operations,1.0
+EN11,Fuel consumption from other fossil sources,Total,CY2024,2.83,MWh,Own operations,1.0
+EN12,Purchased electricity from fossil sources (grid),Total,CY2024,1858.26,MWh,Own operations,1.0
+EN20,Purchased renewable electricity (PPA and green tariff),Total,CY2024,28120.264,MWh,Own operations,1.0
+EN20,Purchased renewable electricity (PPA and green tariff),Green Tariff,CY2024,1967.204,MWh,Own operations,1.0
+EN20,Purchased renewable electricity (PPA and green tariff),PPA-Renewable,CY2024,26153.06,MWh,Own operations,1.0
+EN21,On-site solar electricity consumed,Total,CY2024,3474.418,MWh,Own operations,1.0
+EN40,Renewable energy production (on-site solar),Total,CY2024,3474.418,MWh,Own operations,1.0
+EN31,Renewable share of total energy,Total,CY2024,59.704,%,Own operations,1.0
+EN32,Renewable share of electricity,Total,CY2024,94.445,%,Own operations,1.0
+EN33,Non-renewable share of total energy,Total,CY2024,40.296,%,Own operations,1.0
+GH01,Gross Scope 1 GHG emissions (as recorded),Total,CY2024,6601.214,tCO2e,Own operations,1.0
+GH01,Gross Scope 1 GHG emissions (as recorded),Stationary combustion (diesel),CY2024,2295.385,tCO2e,Own operations,1.0
+GH01,Gross Scope 1 GHG emissions (as recorded),Mobile combustion,CY2024,748.721,tCO2e,Own operations,1.0
+GH01,Gross Scope 1 GHG emissions (as recorded),Fugitive refrigerants,CY2024,1631.5,tCO2e,Own operations,1.0
+GH01,Gross Scope 1 GHG emissions (as recorded),Process and auxiliary gases,CY2024,1925.608,tCO2e,Own operations,1.0
+GH01a,Scope 1 stationary diesel by point of use,DG Set,CY2024,33.015,tCO2e,Own operations,1.0
+GH01a,Scope 1 stationary diesel by point of use,Engine Testing,CY2024,590.078,tCO2e,Own operations,1.0
+GH01a,Scope 1 stationary diesel by point of use,R&D Testing - External Filling,CY2024,299.683,tCO2e,Own operations,1.0
+GH01a,Scope 1 stationary diesel by point of use,R&D Testing - Internal Filling,CY2024,1372.608,tCO2e,Own operations,1.0
+GH02,Fugitive emissions by gas,Carbon dioxide,CY2024,0.228,tCO2e,Own operations,1.0
+GH02,Fugitive emissions by gas,R-134a,CY2024,543.15,tCO2e,Own operations,1.0
+GH02,Fugitive emissions by gas,R-22,CY2024,305.76,tCO2e,Own operations,1.0
+GH02,Fugitive emissions by gas,R-32,CY2024,16.962,tCO2e,Own operations,1.0
+GH02,Fugitive emissions by gas,R-407C,CY2024,85.0,tCO2e,Own operations,1.0
+GH02,Fugitive emissions by gas,R-410A,CY2024,680.4,tCO2e,Own operations,1.0
+GH03,Scope 1 excluding R-22 (GHG Protocol basket),Total,CY2024,6295.454,tCO2e,Own operations,1.0
+GH04,"R-22 (HCFC, ozone-depleting) topped up",Total,CY2024,156.0,kg,Own operations,1.0
+GH04t,R-22 expressed as CO2e,Total,CY2024,305.76,tCO2e,Own operations,1.0
+GH05,Share of Scope 1 under the EU ETS,Total,CY2024,0.0,%,Own operations,1.0
+GH10,"Gross Scope 2 GHG emissions, location-based",Total,CY2024,21414.29,tCO2e,Own operations,1.0
+GH10x,"Of which on-site third-party solar (OPEX Solar), if treated as grid-delivered",Total,CY2024,1393.327,tCO2e,Own operations,1.0
+GH11,"Gross Scope 2 GHG emissions, market-based",Total,CY2024,1350.955,tCO2e,Own operations,1.0
+GH30,Scope 1 + 2 (location-based),Total,CY2024,28015.504,tCO2e,Own operations,1.0
+GH31,Scope 1 + 2 (market-based),Total,CY2024,7952.169,tCO2e,Own operations,1.0
+GH40,Biogenic CO2 from biomass,Total,CY2024,0.0,tCO2e,Own operations,1.0
+WS02,Hazardous waste generated,Total,CY2024,408.048,t,Own operations,1.0
+WS01,Hazardous waste by stream,12.1-Acidic and Alkaline Residues,CY2024,0.0,t,Own operations,1.0
+WS01,Hazardous waste by stream,12.5-Phosphate Sludge,CY2024,4.13,t,Own operations,1.0
+WS01,Hazardous waste by stream,20.2-Spent solvents,CY2024,11.552,t,Own operations,1.0
+WS01,Hazardous waste by stream,"21.1-Process wastes, residues and sludge",CY2024,204.084,t,Own operations,1.0
+WS01,Hazardous waste by stream,23.1-Wastes or residues,CY2024,7.647,t,Own operations,1.0
+WS01,Hazardous waste by stream,33.1-Empty barrels/containers/liners contaminated,CY2024,80.793,t,Own operations,1.0
+WS01,Hazardous waste by stream,35.3 Chemical Sludge,CY2024,80.59,t,Own operations,1.0
+WS01,Hazardous waste by stream,5.1-Used or spent oil,CY2024,5.86,t,Own operations,1.0
+WS01,Hazardous waste by stream,5.2-Wastes/residues containing oil,CY2024,13.392,t,Own operations,1.0
+EN30,Total energy consumption,Total,CY2025,49925.914,MWh,Own operations,1.0
+EN13,Energy consumption from fossil sources,Total,CY2025,16292.34,MWh,Own operations,1.0
+EN14,Energy consumption from nuclear sources,Total,CY2025,0.0,MWh,Own operations,1.0
+EN22,Energy consumption from renewable sources,Total,CY2025,33633.574,MWh,Own operations,1.0
+EN05,Fuel consumption from coal and coal products,Total,CY2025,0.0,MWh,Own operations,1.0
+EN10,Fuel consumption from crude oil and petroleum products,Total,CY2025,16290.556,MWh,Own operations,1.0
+EN10,Fuel consumption from crude oil and petroleum products,Stationary diesel,CY2025,7315.467,MWh,Own operations,1.0
+EN10,Fuel consumption from crude oil and petroleum products,Mobile diesel and gasoline,CY2025,2192.495,MWh,Own operations,1.0
+EN10,Fuel consumption from crude oil and petroleum products,Propane,CY2025,6782.594,MWh,Own operations,1.0
+EN07,Fuel consumption from natural gas,Total,CY2025,0.0,MWh,Own operations,1.0
+EN11,Fuel consumption from other fossil sources,Total,CY2025,1.784,MWh,Own operations,1.0
+EN12,Purchased electricity from fossil sources (grid),Total,CY2025,0.0,MWh,Own operations,1.0
+EN20,Purchased renewable electricity (PPA and green tariff),Total,CY2025,30407.981,MWh,Own operations,1.0
+EN20,Purchased renewable electricity (PPA and green tariff),PPA-Renewable,CY2025,30407.981,MWh,Own operations,1.0
+EN21,On-site solar electricity consumed,Total,CY2025,3225.593,MWh,Own operations,1.0
+EN40,Renewable energy production (on-site solar),Total,CY2025,3225.593,MWh,Own operations,1.0
+EN31,Renewable share of total energy,Total,CY2025,67.367,%,Own operations,1.0
+EN32,Renewable share of electricity,Total,CY2025,100.0,%,Own operations,1.0
+EN33,Non-renewable share of total energy,Total,CY2025,32.633,%,Own operations,1.0
+GH01,Gross Scope 1 GHG emissions (as recorded),Total,CY2025,5507.779,tCO2e,Own operations,1.0
+GH01,Gross Scope 1 GHG emissions (as recorded),Stationary combustion (diesel),CY2025,1951.474,tCO2e,Own operations,1.0
+GH01,Gross Scope 1 GHG emissions (as recorded),Mobile combustion,CY2025,633.532,tCO2e,Own operations,1.0
+GH01,Gross Scope 1 GHG emissions (as recorded),Fugitive refrigerants,CY2025,1343.542,tCO2e,Own operations,1.0
+GH01,Gross Scope 1 GHG emissions (as recorded),Process and auxiliary gases,CY2025,1579.23,tCO2e,Own operations,1.0
+GH01a,Scope 1 stationary diesel by point of use,DG Set,CY2025,32.053,tCO2e,Own operations,1.0
+GH01a,Scope 1 stationary diesel by point of use,Engine Testing,CY2025,558.834,tCO2e,Own operations,1.0
+GH01a,Scope 1 stationary diesel by point of use,R&D Testing - External Filling,CY2025,598.822,tCO2e,Own operations,1.0
+GH01a,Scope 1 stationary diesel by point of use,R&D Testing - Internal Filling,CY2025,761.764,tCO2e,Own operations,1.0
+GH02,Fugitive emissions by gas,Carbon dioxide,CY2025,0.298,tCO2e,Own operations,1.0
+GH02,Fugitive emissions by gas,R-134a,CY2025,313.65,tCO2e,Own operations,1.0
+GH02,Fugitive emissions by gas,R-22,CY2025,237.16,tCO2e,Own operations,1.0
+GH02,Fugitive emissions by gas,R-32,CY2025,15.034,tCO2e,Own operations,1.0
+GH02,Fugitive emissions by gas,R-407C,CY2025,34.0,tCO2e,Own operations,1.0
+GH02,Fugitive emissions by gas,R-410A,CY2025,743.4,tCO2e,Own operations,1.0
+GH03,Scope 1 excluding R-22 (GHG Protocol basket),Total,CY2025,5270.619,tCO2e,Own operations,1.0
+GH04,"R-22 (HCFC, ozone-depleting) topped up",Total,CY2025,121.0,kg,Own operations,1.0
+GH04t,R-22 expressed as CO2e,Total,CY2025,237.16,tCO2e,Own operations,1.0
+GH05,Share of Scope 1 under the EU ETS,Total,CY2025,0.0,%,Own operations,1.0
+GH10,"Gross Scope 2 GHG emissions, location-based",Total,CY2025,20783.525,tCO2e,Own operations,1.0
+GH10x,"Of which on-site third-party solar (OPEX Solar), if treated as grid-delivered",Total,CY2025,1340.973,tCO2e,Own operations,1.0
+GH11,"Gross Scope 2 GHG emissions, market-based",Total,CY2025,0.0,tCO2e,Own operations,1.0
+GH30,Scope 1 + 2 (location-based),Total,CY2025,26291.304,tCO2e,Own operations,1.0
+GH31,Scope 1 + 2 (market-based),Total,CY2025,5507.779,tCO2e,Own operations,1.0
+GH40,Biogenic CO2 from biomass,Total,CY2025,0.0,tCO2e,Own operations,1.0
+WS02,Hazardous waste generated,Total,CY2025,336.658,t,Own operations,1.0
+WS01,Hazardous waste by stream,12.1-Acidic and Alkaline Residues,CY2025,0.0,t,Own operations,1.0
+WS01,Hazardous waste by stream,12.5-Phosphate Sludge,CY2025,8.995,t,Own operations,1.0
+WS01,Hazardous waste by stream,20.2-Spent solvents,CY2025,1.634,t,Own operations,1.0
+WS01,Hazardous waste by stream,"21.1-Process wastes, residues and sludge",CY2025,143.617,t,Own operations,1.0
+WS01,Hazardous waste by stream,23.1-Wastes or residues,CY2025,0.951,t,Own operations,1.0
+WS01,Hazardous waste by stream,33.1-Empty barrels/containers/liners contaminated,CY2025,73.649,t,Own operations,1.0
+WS01,Hazardous waste by stream,35.3 Chemical Sludge,CY2025,84.475,t,Own operations,1.0
+WS01,Hazardous waste by stream,5.1-Used or spent oil,CY2025,10.53,t,Own operations,1.0
+WS01,Hazardous waste by stream,5.2-Wastes/residues containing oil,CY2025,12.807,t,Own operations,1.0
+EN30,Total energy consumption,Total,CY2026 Jan-May,18362.121,MWh,Own operations,1.0
+EN13,Energy consumption from fossil sources,Total,CY2026 Jan-May,4065.356,MWh,Own operations,1.0
+EN14,Energy consumption from nuclear sources,Total,CY2026 Jan-May,0.0,MWh,Own operations,1.0
+EN22,Energy consumption from renewable sources,Total,CY2026 Jan-May,14296.765,MWh,Own operations,1.0
+EN05,Fuel consumption from coal and coal products,Total,CY2026 Jan-May,0.0,MWh,Own operations,1.0
+EN10,Fuel consumption from crude oil and petroleum products,Total,CY2026 Jan-May,4064.337,MWh,Own operations,1.0
+EN10,Fuel consumption from crude oil and petroleum products,Stationary diesel,CY2026 Jan-May,2267.85,MWh,Own operations,1.0
+EN10,Fuel consumption from crude oil and petroleum products,Mobile diesel and gasoline,CY2026 Jan-May,902.054,MWh,Own operations,1.0
+EN10,Fuel consumption from crude oil and petroleum products,Propane,CY2026 Jan-May,894.434,MWh,Own operations,1.0
+EN07,Fuel consumption from natural gas,Total,CY2026 Jan-May,0.0,MWh,Own operations,1.0
+EN11,Fuel consumption from other fossil sources,Total,CY2026 Jan-May,1.019,MWh,Own operations,1.0
+EN12,Purchased electricity from fossil sources (grid),Total,CY2026 Jan-May,0.0,MWh,Own operations,1.0
+EN20,Purchased renewable electricity (PPA and green tariff),Total,CY2026 Jan-May,13028.422,MWh,Own operations,1.0
+EN20,Purchased renewable electricity (PPA and green tariff),Green Tariff,CY2026 Jan-May,110.86,MWh,Own operations,1.0
+EN20,Purchased renewable electricity (PPA and green tariff),PPA-Renewable,CY2026 Jan-May,12917.562,MWh,Own operations,1.0
+EN21,On-site solar electricity consumed,Total,CY2026 Jan-May,1268.343,MWh,Own operations,1.0
+EN40,Renewable energy production (on-site solar),Total,CY2026 Jan-May,1268.343,MWh,Own operations,1.0
+EN31,Renewable share of total energy,Total,CY2026 Jan-May,77.86,%,Own operations,1.0
+EN32,Renewable share of electricity,Total,CY2026 Jan-May,100.0,%,Own operations,1.0
+EN33,Non-renewable share of total energy,Total,CY2026 Jan-May,22.14,%,Own operations,1.0
+GH01,Gross Scope 1 GHG emissions (as recorded),Total,CY2026 Jan-May,1445.145,tCO2e,Own operations,1.0
+GH01,Gross Scope 1 GHG emissions (as recorded),Stationary combustion (diesel),CY2026 Jan-May,604.972,tCO2e,Own operations,1.0
+GH01,Gross Scope 1 GHG emissions (as recorded),Mobile combustion,CY2026 Jan-May,259.051,tCO2e,Own operations,1.0
+GH01,Gross Scope 1 GHG emissions (as recorded),Fugitive refrigerants,CY2026 Jan-May,368.964,tCO2e,Own operations,1.0
+GH01,Gross Scope 1 GHG emissions (as recorded),Process and auxiliary gases,CY2026 Jan-May,212.158,tCO2e,Own operations,1.0
+GH01a,Scope 1 stationary diesel by point of use,DG Set,CY2026 Jan-May,19.041,tCO2e,Own operations,1.0
+GH01a,Scope 1 stationary diesel by point of use,Engine Testing,CY2026 Jan-May,252.517,tCO2e,Own operations,1.0
+GH01a,Scope 1 stationary diesel by point of use,R&D Testing - External Filling,CY2026 Jan-May,104.737,tCO2e,Own operations,1.0
+GH01a,Scope 1 stationary diesel by point of use,R&D Testing - Internal Filling,CY2026 Jan-May,228.676,tCO2e,Own operations,1.0
+GH02,Fugitive emissions by gas,Carbon dioxide,CY2026 Jan-May,0.139,tCO2e,Own operations,1.0
+GH02,Fugitive emissions by gas,R-134a,CY2026 Jan-May,189.72,tCO2e,Own operations,1.0
+GH02,Fugitive emissions by gas,R-22,CY2026 Jan-May,7.84,tCO2e,Own operations,1.0
+GH02,Fugitive emissions by gas,R-32,CY2026 Jan-May,11.565,tCO2e,Own operations,1.0
+GH02,Fugitive emissions by gas,R-407C,CY2026 Jan-May,8.5,tCO2e,Own operations,1.0
+GH02,Fugitive emissions by gas,R-410A,CY2026 Jan-May,151.2,tCO2e,Own operations,1.0
+GH03,Scope 1 excluding R-22 (GHG Protocol basket),Total,CY2026 Jan-May,1437.305,tCO2e,Own operations,1.0
+GH04,"R-22 (HCFC, ozone-depleting) topped up",Total,CY2026 Jan-May,4.0,kg,Own operations,1.0
+GH04t,R-22 expressed as CO2e,Total,CY2026 Jan-May,7.84,tCO2e,Own operations,1.0
+GH05,Share of Scope 1 under the EU ETS,Total,CY2026 Jan-May,0.0,%,Own operations,1.0
+GH10,"Gross Scope 2 GHG emissions, location-based",Total,CY2026 Jan-May,8794.185,tCO2e,Own operations,1.0
+GH10x,"Of which on-site third-party solar (OPEX Solar), if treated as grid-delivered",Total,CY2026 Jan-May,544.901,tCO2e,Own operations,1.0
+GH11,"Gross Scope 2 GHG emissions, market-based",Total,CY2026 Jan-May,0.0,tCO2e,Own operations,1.0
+GH30,Scope 1 + 2 (location-based),Total,CY2026 Jan-May,10239.329,tCO2e,Own operations,1.0
+GH31,Scope 1 + 2 (market-based),Total,CY2026 Jan-May,1445.145,tCO2e,Own operations,1.0
+GH40,Biogenic CO2 from biomass,Total,CY2026 Jan-May,0.0,tCO2e,Own operations,1.0
+GH20,Scope 3: vehicle deliveries by road and rail,Total,CY2026 Jan-May,5253.909,tCO2e,Downstream value chain,0.6
+GH20,Scope 3: vehicle deliveries by road and rail,Road,CY2026 Jan-May,5239.441,tCO2e,Downstream value chain,0.6
+GH20,Scope 3: vehicle deliveries by road and rail,Rail,CY2026 Jan-May,14.468,tCO2e,Downstream value chain,0.6
+GH21,Road delivery emissions by destination state,Andra Pradesh,CY2026 Jan-May,245.761,tCO2e,Downstream value chain,0.6
+GH21,Road delivery emissions by destination state,Arunachal Pradesh,CY2026 Jan-May,54.791,tCO2e,Downstream value chain,0.6
+GH21,Road delivery emissions by destination state,Assam,CY2026 Jan-May,63.287,tCO2e,Downstream value chain,0.6
+GH21,Road delivery emissions by destination state,Bihar,CY2026 Jan-May,34.175,tCO2e,Downstream value chain,0.6
+GH21,Road delivery emissions by destination state,Chhattisgarh,CY2026 Jan-May,145.834,tCO2e,Downstream value chain,0.6
+GH21,Road delivery emissions by destination state,Delhi,CY2026 Jan-May,106.704,tCO2e,Downstream value chain,0.6
+GH21,Road delivery emissions by destination state,Goa,CY2026 Jan-May,7.926,tCO2e,Downstream value chain,0.6
+GH21,Road delivery emissions by destination state,Gujarat,CY2026 Jan-May,550.16,tCO2e,Downstream value chain,0.6
+GH21,Road delivery emissions by destination state,Haryana,CY2026 Jan-May,491.734,tCO2e,Downstream value chain,0.6
+GH21,Road delivery emissions by destination state,Himachal Pradesh,CY2026 Jan-May,158.145,tCO2e,Downstream value chain,0.6
+GH21,Road delivery emissions by destination state,Jammu and Kashmir,CY2026 Jan-May,23.904,tCO2e,Downstream value chain,0.6
+GH21,Road delivery emissions by destination state,Jharkhand,CY2026 Jan-May,101.904,tCO2e,Downstream value chain,0.6
+GH21,Road delivery emissions by destination state,Karnataka,CY2026 Jan-May,331.38,tCO2e,Downstream value chain,0.6
+GH21,Road delivery emissions by destination state,Kerala,CY2026 Jan-May,280.252,tCO2e,Downstream value chain,0.6
+GH21,Road delivery emissions by destination state,Madhya Pradesh,CY2026 Jan-May,177.993,tCO2e,Downstream value chain,0.6
+GH21,Road delivery emissions by destination state,Maharashtra,CY2026 Jan-May,647.455,tCO2e,Downstream value chain,0.6
+GH21,Road delivery emissions by destination state,Mizoram,CY2026 Jan-May,29.601,tCO2e,Downstream value chain,0.6
+GH21,Road delivery emissions by destination state,Nagaland,CY2026 Jan-May,11.552,tCO2e,Downstream value chain,0.6
+GH21,Road delivery emissions by destination state,Orissa,CY2026 Jan-May,216.735,tCO2e,Downstream value chain,0.6
+GH21,Road delivery emissions by destination state,Punjab,CY2026 Jan-May,365.743,tCO2e,Downstream value chain,0.6
+GH21,Road delivery emissions by destination state,Rajasthan,CY2026 Jan-May,426.63,tCO2e,Downstream value chain,0.6
+GH21,Road delivery emissions by destination state,Tamil Nadu,CY2026 Jan-May,158.953,tCO2e,Downstream value chain,0.6
+GH21,Road delivery emissions by destination state,Telangana,CY2026 Jan-May,142.221,tCO2e,Downstream value chain,0.6
+GH21,Road delivery emissions by destination state,Uttar Pradesh,CY2026 Jan-May,98.389,tCO2e,Downstream value chain,0.6
+GH21,Road delivery emissions by destination state,Uttarakhand,CY2026 Jan-May,36.626,tCO2e,Downstream value chain,0.6
+GH21,Road delivery emissions by destination state,West Bengal,CY2026 Jan-May,331.585,tCO2e,Downstream value chain,0.6
+EN30,Total energy consumption,Total,FY2024-25,51246.379,MWh,Own operations,1.0
+EN13,Energy consumption from fossil sources,Total,FY2024-25,18040.088,MWh,Own operations,1.0
+EN14,Energy consumption from nuclear sources,Total,FY2024-25,0.0,MWh,Own operations,1.0
+EN22,Energy consumption from renewable sources,Total,FY2024-25,33206.291,MWh,Own operations,1.0
+EN05,Fuel consumption from coal and coal products,Total,FY2024-25,0.0,MWh,Own operations,1.0
+EN10,Fuel consumption from crude oil and petroleum products,Total,FY2024-25,18037.714,MWh,Own operations,1.0
+EN10,Fuel consumption from crude oil and petroleum products,Stationary diesel,FY2024-25,8002.386,MWh,Own operations,1.0
+EN10,Fuel consumption from crude oil and petroleum products,Mobile diesel and gasoline,FY2024-25,2486.591,MWh,Own operations,1.0
+EN10,Fuel consumption from crude oil and petroleum products,Propane,FY2024-25,7548.737,MWh,Own operations,1.0
+EN07,Fuel consumption from natural gas,Total,FY2024-25,0.0,MWh,Own operations,1.0
+EN11,Fuel consumption from other fossil sources,Total,FY2024-25,2.374,MWh,Own operations,1.0
+EN12,Purchased electricity from fossil sources (grid),Total,FY2024-25,0.0,MWh,Own operations,1.0
+EN20,Purchased renewable electricity (PPA and green tariff),Total,FY2024-25,29734.025,MWh,Own operations,1.0
+EN20,Purchased renewable electricity (PPA and green tariff),Green Tariff,FY2024-25,1967.204,MWh,Own operations,1.0
+EN20,Purchased renewable electricity (PPA and green tariff),PPA-Renewable,FY2024-25,27766.821,MWh,Own operations,1.0
+EN21,On-site solar electricity consumed,Total,FY2024-25,3472.266,MWh,Own operations,1.0
+EN40,Renewable energy production (on-site solar),Total,FY2024-25,3472.266,MWh,Own operations,1.0
+EN31,Renewable share of total energy,Total,FY2024-25,64.797,%,Own operations,1.0
+EN32,Renewable share of electricity,Total,FY2024-25,100.0,%,Own operations,1.0
+EN33,Non-renewable share of total energy,Total,FY2024-25,35.203,%,Own operations,1.0
+GH01,Gross Scope 1 GHG emissions (as recorded),Total,FY2024-25,6444.852,tCO2e,Own operations,1.0
+GH01,Gross Scope 1 GHG emissions (as recorded),Stationary combustion (diesel),FY2024-25,2134.716,tCO2e,Own operations,1.0
+GH01,Gross Scope 1 GHG emissions (as recorded),Mobile combustion,FY2024-25,718.525,tCO2e,Own operations,1.0
+GH01,Gross Scope 1 GHG emissions (as recorded),Fugitive refrigerants,FY2024-25,1833.447,tCO2e,Own operations,1.0
+GH01,Gross Scope 1 GHG emissions (as recorded),Process and auxiliary gases,FY2024-25,1758.163,tCO2e,Own operations,1.0
+GH01a,Scope 1 stationary diesel by point of use,DG Set,FY2024-25,36.834,tCO2e,Own operations,1.0
+GH01a,Scope 1 stationary diesel by point of use,Engine Testing,FY2024-25,534.886,tCO2e,Own operations,1.0
+GH01a,Scope 1 stationary diesel by point of use,R&D Testing - External Filling,FY2024-25,216.565,tCO2e,Own operations,1.0
+GH01a,Scope 1 stationary diesel by point of use,R&D Testing - Internal Filling,FY2024-25,1346.431,tCO2e,Own operations,1.0
+GH02,Fugitive emissions by gas,Carbon dioxide,FY2024-25,0.273,tCO2e,Own operations,1.0
+GH02,Fugitive emissions by gas,R-134a,FY2024-25,543.15,tCO2e,Own operations,1.0
+GH02,Fugitive emissions by gas,R-22,FY2024-25,395.92,tCO2e,Own operations,1.0
+GH02,Fugitive emissions by gas,R-32,FY2024-25,18.504,tCO2e,Own operations,1.0
+GH02,Fugitive emissions by gas,R-407C,FY2024-25,98.6,tCO2e,Own operations,1.0
+GH02,Fugitive emissions by gas,R-410A,FY2024-25,777.0,tCO2e,Own operations,1.0
+GH03,Scope 1 excluding R-22 (GHG Protocol basket),Total,FY2024-25,6048.932,tCO2e,Own operations,1.0
+GH04,"R-22 (HCFC, ozone-depleting) topped up",Total,FY2024-25,202.0,kg,Own operations,1.0
+GH04t,R-22 expressed as CO2e,Total,FY2024-25,395.92,tCO2e,Own operations,1.0
+GH05,Share of Scope 1 under the EU ETS,Total,FY2024-25,0.0,%,Own operations,1.0
+GH10,"Gross Scope 2 GHG emissions, location-based",Total,FY2024-25,21111.158,tCO2e,Own operations,1.0
+GH10x,"Of which on-site third-party solar (OPEX Solar), if treated as grid-delivered",Total,FY2024-25,1378.728,tCO2e,Own operations,1.0
+GH11,"Gross Scope 2 GHG emissions, market-based",Total,FY2024-25,0.0,tCO2e,Own operations,1.0
+GH30,Scope 1 + 2 (location-based),Total,FY2024-25,27556.009,tCO2e,Own operations,1.0
+GH31,Scope 1 + 2 (market-based),Total,FY2024-25,6444.852,tCO2e,Own operations,1.0
+GH40,Biogenic CO2 from biomass,Total,FY2024-25,0.0,tCO2e,Own operations,1.0
+WS02,Hazardous waste generated,Total,FY2024-25,340.478,t,Own operations,1.0
+WS01,Hazardous waste by stream,12.1-Acidic and Alkaline Residues,FY2024-25,0.0,t,Own operations,1.0
+WS01,Hazardous waste by stream,12.5-Phosphate Sludge,FY2024-25,3.66,t,Own operations,1.0
+WS01,Hazardous waste by stream,20.2-Spent solvents,FY2024-25,10.061,t,Own operations,1.0
+WS01,Hazardous waste by stream,"21.1-Process wastes, residues and sludge",FY2024-25,165.944,t,Own operations,1.0
+WS01,Hazardous waste by stream,23.1-Wastes or residues,FY2024-25,7.186,t,Own operations,1.0
+WS01,Hazardous waste by stream,33.1-Empty barrels/containers/liners contaminated,FY2024-25,70.23,t,Own operations,1.0
+WS01,Hazardous waste by stream,35.3 Chemical Sludge,FY2024-25,60.8,t,Own operations,1.0
+WS01,Hazardous waste by stream,5.1-Used or spent oil,FY2024-25,8.227,t,Own operations,1.0
+WS01,Hazardous waste by stream,5.2-Wastes/residues containing oil,FY2024-25,14.37,t,Own operations,1.0
+EN30,Total energy consumption,Total,FY2025-26,48497.707,MWh,Own operations,1.0
+EN13,Energy consumption from fossil sources,Total,FY2025-26,14863.12,MWh,Own operations,1.0
+EN14,Energy consumption from nuclear sources,Total,FY2025-26,0.0,MWh,Own operations,1.0
+EN22,Energy consumption from renewable sources,Total,FY2025-26,33634.587,MWh,Own operations,1.0
+EN05,Fuel consumption from coal and coal products,Total,FY2025-26,0.0,MWh,Own operations,1.0
+EN10,Fuel consumption from crude oil and petroleum products,Total,FY2025-26,14861.229,MWh,Own operations,1.0
+EN10,Fuel consumption from crude oil and petroleum products,Stationary diesel,FY2025-26,7101.426,MWh,Own operations,1.0
+EN10,Fuel consumption from crude oil and petroleum products,Mobile diesel and gasoline,FY2025-26,2247.219,MWh,Own operations,1.0
+EN10,Fuel consumption from crude oil and petroleum products,Propane,FY2025-26,5512.585,MWh,Own operations,1.0
+EN07,Fuel consumption from natural gas,Total,FY2025-26,0.0,MWh,Own operations,1.0
+EN11,Fuel consumption from other fossil sources,Total,FY2025-26,1.891,MWh,Own operations,1.0
+EN12,Purchased electricity from fossil sources (grid),Total,FY2025-26,0.0,MWh,Own operations,1.0
+EN20,Purchased renewable electricity (PPA and green tariff),Total,FY2025-26,30597.718,MWh,Own operations,1.0
+EN20,Purchased renewable electricity (PPA and green tariff),Green Tariff,FY2025-26,110.859,MWh,Own operations,1.0
+EN20,Purchased renewable electricity (PPA and green tariff),PPA-Renewable,FY2025-26,30486.859,MWh,Own operations,1.0
+EN21,On-site solar electricity consumed,Total,FY2025-26,3036.869,MWh,Own operations,1.0
+EN40,Renewable energy production (on-site solar),Total,FY2025-26,3036.869,MWh,Own operations,1.0
+EN31,Renewable share of total energy,Total,FY2025-26,69.353,%,Own operations,1.0
+EN32,Renewable share of electricity,Total,FY2025-26,100.0,%,Own operations,1.0
+EN33,Non-renewable share of total energy,Total,FY2025-26,30.647,%,Own operations,1.0
+GH01,Gross Scope 1 GHG emissions (as recorded),Total,FY2025-26,4965.636,tCO2e,Own operations,1.0
+GH01,Gross Scope 1 GHG emissions (as recorded),Stationary combustion (diesel),FY2025-26,1894.376,tCO2e,Own operations,1.0
+GH01,Gross Scope 1 GHG emissions (as recorded),Mobile combustion,FY2025-26,649.442,tCO2e,Own operations,1.0
+GH01,Gross Scope 1 GHG emissions (as recorded),Fugitive refrigerants,FY2025-26,1135.215,tCO2e,Own operations,1.0
+GH01,Gross Scope 1 GHG emissions (as recorded),Process and auxiliary gases,FY2025-26,1286.603,tCO2e,Own operations,1.0
+GH01a,Scope 1 stationary diesel by point of use,DG Set,FY2025-26,28.657,tCO2e,Own operations,1.0
+GH01a,Scope 1 stationary diesel by point of use,Engine Testing,FY2025-26,573.581,tCO2e,Own operations,1.0
+GH01a,Scope 1 stationary diesel by point of use,R&D Testing - External Filling,FY2025-26,566.068,tCO2e,Own operations,1.0
+GH01a,Scope 1 stationary diesel by point of use,R&D Testing - Internal Filling,FY2025-26,726.071,tCO2e,Own operations,1.0
+GH02,Fugitive emissions by gas,Carbon dioxide,FY2025-26,0.274,tCO2e,Own operations,1.0
+GH02,Fugitive emissions by gas,R-134a,FY2025-26,365.67,tCO2e,Own operations,1.0
+GH02,Fugitive emissions by gas,R-22,FY2025-26,131.32,tCO2e,Own operations,1.0
+GH02,Fugitive emissions by gas,R-32,FY2025-26,11.95,tCO2e,Own operations,1.0
+GH02,Fugitive emissions by gas,R-407C,FY2025-26,17.0,tCO2e,Own operations,1.0
+GH02,Fugitive emissions by gas,R-410A,FY2025-26,609.0,tCO2e,Own operations,1.0
+GH03,Scope 1 excluding R-22 (GHG Protocol basket),Total,FY2025-26,4834.316,tCO2e,Own operations,1.0
+GH04,"R-22 (HCFC, ozone-depleting) topped up",Total,FY2025-26,67.0,kg,Own operations,1.0
+GH04t,R-22 expressed as CO2e,Total,FY2025-26,131.32,tCO2e,Own operations,1.0
+GH05,Share of Scope 1 under the EU ETS,Total,FY2025-26,0.0,%,Own operations,1.0
+GH10,"Gross Scope 2 GHG emissions, location-based",Total,FY2025-26,20653.46,tCO2e,Own operations,1.0
+GH10x,"Of which on-site third-party solar (OPEX Solar), if treated as grid-delivered",Total,FY2025-26,1268.619,tCO2e,Own operations,1.0
+GH11,"Gross Scope 2 GHG emissions, market-based",Total,FY2025-26,0.0,tCO2e,Own operations,1.0
+GH30,Scope 1 + 2 (location-based),Total,FY2025-26,25619.095,tCO2e,Own operations,1.0
+GH31,Scope 1 + 2 (market-based),Total,FY2025-26,4965.636,tCO2e,Own operations,1.0
+GH40,Biogenic CO2 from biomass,Total,FY2025-26,0.0,tCO2e,Own operations,1.0
+GH20,Scope 3: vehicle deliveries by road and rail,Total,FY2025-26,5253.909,tCO2e,Downstream value chain,0.25
+GH20,Scope 3: vehicle deliveries by road and rail,Road,FY2025-26,5239.441,tCO2e,Downstream value chain,0.25
+GH20,Scope 3: vehicle deliveries by road and rail,Rail,FY2025-26,14.468,tCO2e,Downstream value chain,0.25
+GH21,Road delivery emissions by destination state,Andra Pradesh,FY2025-26,245.761,tCO2e,Downstream value chain,0.25
+GH21,Road delivery emissions by destination state,Arunachal Pradesh,FY2025-26,54.791,tCO2e,Downstream value chain,0.25
+GH21,Road delivery emissions by destination state,Assam,FY2025-26,63.287,tCO2e,Downstream value chain,0.25
+GH21,Road delivery emissions by destination state,Bihar,FY2025-26,34.175,tCO2e,Downstream value chain,0.25
+GH21,Road delivery emissions by destination state,Chhattisgarh,FY2025-26,145.834,tCO2e,Downstream value chain,0.25
+GH21,Road delivery emissions by destination state,Delhi,FY2025-26,106.704,tCO2e,Downstream value chain,0.25
+GH21,Road delivery emissions by destination state,Goa,FY2025-26,7.926,tCO2e,Downstream value chain,0.25
+GH21,Road delivery emissions by destination state,Gujarat,FY2025-26,550.16,tCO2e,Downstream value chain,0.25
+GH21,Road delivery emissions by destination state,Haryana,FY2025-26,491.734,tCO2e,Downstream value chain,0.25
+GH21,Road delivery emissions by destination state,Himachal Pradesh,FY2025-26,158.145,tCO2e,Downstream value chain,0.25
+GH21,Road delivery emissions by destination state,Jammu and Kashmir,FY2025-26,23.904,tCO2e,Downstream value chain,0.25
+GH21,Road delivery emissions by destination state,Jharkhand,FY2025-26,101.904,tCO2e,Downstream value chain,0.25
+GH21,Road delivery emissions by destination state,Karnataka,FY2025-26,331.38,tCO2e,Downstream value chain,0.25
+GH21,Road delivery emissions by destination state,Kerala,FY2025-26,280.252,tCO2e,Downstream value chain,0.25
+GH21,Road delivery emissions by destination state,Madhya Pradesh,FY2025-26,177.993,tCO2e,Downstream value chain,0.25
+GH21,Road delivery emissions by destination state,Maharashtra,FY2025-26,647.455,tCO2e,Downstream value chain,0.25
+GH21,Road delivery emissions by destination state,Mizoram,FY2025-26,29.601,tCO2e,Downstream value chain,0.25
+GH21,Road delivery emissions by destination state,Nagaland,FY2025-26,11.552,tCO2e,Downstream value chain,0.25
+GH21,Road delivery emissions by destination state,Orissa,FY2025-26,216.735,tCO2e,Downstream value chain,0.25
+GH21,Road delivery emissions by destination state,Punjab,FY2025-26,365.743,tCO2e,Downstream value chain,0.25
+GH21,Road delivery emissions by destination state,Rajasthan,FY2025-26,426.63,tCO2e,Downstream value chain,0.25
+GH21,Road delivery emissions by destination state,Tamil Nadu,FY2025-26,158.953,tCO2e,Downstream value chain,0.25
+GH21,Road delivery emissions by destination state,Telangana,FY2025-26,142.221,tCO2e,Downstream value chain,0.25
+GH21,Road delivery emissions by destination state,Uttar Pradesh,FY2025-26,98.389,tCO2e,Downstream value chain,0.25
+GH21,Road delivery emissions by destination state,Uttarakhand,FY2025-26,36.626,tCO2e,Downstream value chain,0.25
+GH21,Road delivery emissions by destination state,West Bengal,FY2025-26,331.585,tCO2e,Downstream value chain,0.25
+WS02,Hazardous waste generated,Total,FY2025-26,255.25,t,Own operations,0.75
+WS01,Hazardous waste by stream,12.1-Acidic and Alkaline Residues,FY2025-26,0.0,t,Own operations,0.75
+WS01,Hazardous waste by stream,12.5-Phosphate Sludge,FY2025-26,8.015,t,Own operations,0.75
+WS01,Hazardous waste by stream,20.2-Spent solvents,FY2025-26,0.0,t,Own operations,0.75
+WS01,Hazardous waste by stream,"21.1-Process wastes, residues and sludge",FY2025-26,102.227,t,Own operations,0.75
+WS01,Hazardous waste by stream,23.1-Wastes or residues,FY2025-26,0.0,t,Own operations,0.75
+WS01,Hazardous waste by stream,33.1-Empty barrels/containers/liners contaminated,FY2025-26,56.088,t,Own operations,0.75
+WS01,Hazardous waste by stream,35.3 Chemical Sludge,FY2025-26,73.175,t,Own operations,0.75
+WS01,Hazardous waste by stream,5.1-Used or spent oil,FY2025-26,6.828,t,Own operations,0.75
+WS01,Hazardous waste by stream,5.2-Wastes/residues containing oil,FY2025-26,8.917,t,Own operations,0.75
+GH50,"Change in Scope 1 + 2 (market-based), CY2024 to CY2025",Total,CY2025,-2444.39,tCO2e,Own operations,1.0
+VC10,"Supplier-reported Scope 1 + 2, whole plants, screened (unallocated)",Total,CY2024,2465934.003,tCO2e,Upstream value chain,
+VC10,"Supplier-reported Scope 1 + 2, whole plants, screened (unallocated)",Scope 1 (screened),CY2024,649312.093,tCO2e,Upstream value chain,
+VC10,"Supplier-reported Scope 1 + 2, whole plants, screened (unallocated)",Scope 2,CY2024,1816621.91,tCO2e,Upstream value chain,
+VC11,Supplier-reported Scope 1 + 2 as recorded (before screening),Total,CY2024,3174677.787,tCO2e,Upstream value chain,
+VC12,Supplier Scope 1 + 2 on approved rows only (screened),Total,CY2024,2463513.146,tCO2e,Upstream value chain,
+VC20,Supplier electricity reported,Total,CY2024,4070185.31,MWh,Upstream value chain,
+VC21,Supplier renewable share of electricity,Total,CY2024,36.764,%,Upstream value chain,
+VC01,Supplier plants with any energy return,Total,CY2024,45.2,% of plants,Upstream value chain,
+LOC1,Supplier plants located by PIN code,Total,CY2024,460.0,plants,Value chain,

@@ -1,0 +1,31 @@
+period,metric,days,low,high,basis,label
+1950-79,wbgt28,93.4,,,"ERA5 reanalysis, annual mean",WBGT 28°C+: heavy work needs rest breaks
+1950-79,wbgt30,8.0,,,"ERA5 reanalysis, annual mean",WBGT 30°C+: moderate work needs half of each hour as rest
+1950-79,hi41,24.5,,,"ERA5 reanalysis, annual mean",Heat index 41°C+: danger band
+1950-79,t40,5.0,,,"ERA5 reanalysis, annual mean",40°C+: transformers and chillers lose capacity
+1950-79,tw25,165.4,,,"ERA5 reanalysis, annual mean",Wet bulb 25°C+: humid air at the limit for paint booths and cooling towers
+1981-2010,wbgt28,110.5,,,"ERA5 reanalysis, annual mean",WBGT 28°C+: heavy work needs rest breaks
+1981-2010,wbgt30,14.4,,,"ERA5 reanalysis, annual mean",WBGT 30°C+: moderate work needs half of each hour as rest
+1981-2010,hi41,33.3,,,"ERA5 reanalysis, annual mean",Heat index 41°C+: danger band
+1981-2010,t40,2.5,,,"ERA5 reanalysis, annual mean",40°C+: transformers and chillers lose capacity
+1981-2010,tw25,189.8,,,"ERA5 reanalysis, annual mean",Wet bulb 25°C+: humid air at the limit for paint booths and cooling towers
+today,wbgt28,152.5,,,"ERA5 reanalysis, annual mean",WBGT 28°C+: heavy work needs rest breaks
+today,wbgt30,18.7,,,"ERA5 reanalysis, annual mean",WBGT 30°C+: moderate work needs half of each hour as rest
+today,hi41,47.6,,,"ERA5 reanalysis, annual mean",Heat index 41°C+: danger band
+today,t40,6.0,,,"ERA5 reanalysis, annual mean",40°C+: transformers and chillers lose capacity
+today,tw25,230.0,,,"ERA5 reanalysis, annual mean",Wet bulb 25°C+: humid air at the limit for paint booths and cooling towers
+2030s,wbgt28,176.1,169.5,179.0,"ERA5 2016-25 + change in seven CMIP6 HighResMIP models (median, range)",WBGT 28°C+: heavy work needs rest breaks
+2030s,wbgt30,25.3,20.7,40.6,"ERA5 2016-25 + change in seven CMIP6 HighResMIP models (median, range)",WBGT 30°C+: moderate work needs half of each hour as rest
+2030s,hi41,62.6,52.9,81.9,"ERA5 2016-25 + change in seven CMIP6 HighResMIP models (median, range)",Heat index 41°C+: danger band
+2030s,t40,6.3,4.6,6.7,"ERA5 2016-25 + change in seven CMIP6 HighResMIP models (median, range)",40°C+: transformers and chillers lose capacity
+2030s,tw25,259.1,255.0,267.8,"ERA5 2016-25 + change in seven CMIP6 HighResMIP models (median, range)",Wet bulb 25°C+: humid air at the limit for paint booths and cooling towers
+2040s,wbgt28,197.2,182.1,207.5,"ERA5 2016-25 + change in seven CMIP6 HighResMIP models (median, range)",WBGT 28°C+: heavy work needs rest breaks
+2040s,wbgt30,36.4,30.2,46.2,"ERA5 2016-25 + change in seven CMIP6 HighResMIP models (median, range)",WBGT 30°C+: moderate work needs half of each hour as rest
+2040s,hi41,78.6,66.2,100.3,"ERA5 2016-25 + change in seven CMIP6 HighResMIP models (median, range)",Heat index 41°C+: danger band
+2040s,t40,11.4,7.2,17.8,"ERA5 2016-25 + change in seven CMIP6 HighResMIP models (median, range)",40°C+: transformers and chillers lose capacity
+2040s,tw25,282.7,274.9,291.7,"ERA5 2016-25 + change in seven CMIP6 HighResMIP models (median, range)",Wet bulb 25°C+: humid air at the limit for paint booths and cooling towers
+2050,wbgt28,209.0,185.8,221.8,"ERA5 2016-25 + change in seven CMIP6 HighResMIP models (median, range)",WBGT 28°C+: heavy work needs rest breaks
+2050,wbgt30,42.0,34.4,49.4,"ERA5 2016-25 + change in seven CMIP6 HighResMIP models (median, range)",WBGT 30°C+: moderate work needs half of each hour as rest
+2050,hi41,86.7,72.8,109.5,"ERA5 2016-25 + change in seven CMIP6 HighResMIP models (median, range)",Heat index 41°C+: danger band
+2050,t40,14.2,7.4,23.7,"ERA5 2016-25 + change in seven CMIP6 HighResMIP models (median, range)",40°C+: transformers and chillers lose capacity
+2050,tw25,295.4,283.1,303.7,"ERA5 2016-25 + change in seven CMIP6 HighResMIP models (median, range)",Wet bulb 25°C+: humid air at the limit for paint booths and cooling towers

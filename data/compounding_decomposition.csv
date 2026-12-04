@@ -1,0 +1,4 @@
+period,heat,heat_drought_link,water,storm_plant,storm_suppliers_pacing,storm_suppliers_support_damage,storm_year_plant,storm_year_pacing,storm_year_extra,p_storm,total,severe_total,severe_heat,severe_storm,severe_water
+today,20.94,0.57,0.24,2.95,0.86,1.0,12.96,3.77,4.41,0.23,25.99,50.39,24.44,25.7,0.32
+2030s,24.72,0.56,0.24,3.2,1.06,1.14,13.11,4.34,4.68,0.24,30.36,56.65,29.11,27.32,0.32
+2050,30.11,0.58,0.24,3.58,1.47,1.37,13.38,5.48,5.11,0.27,36.78,66.41,35.89,30.24,0.34

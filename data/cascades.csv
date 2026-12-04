@@ -1,0 +1,10 @@
+chain,name,step,link,figure,source
+C1,Storm to grid to process,1,Storm or cyclone,Gusts above about 120 km/h or 350 mm of rain in 1-3 days close the site,Register R02 R03; storm record
+C1,Storm to grid to process,2,Grid outage,Rs 7 cr of EBITDA per lost plant day; backup diesel peaks after cyclones,Register R04; DICV site data
+C1,Storm to grid to process,3,Process restart,Paint and machining need stable temperature and humidity to restart; not yet priced,New: not in register
+C2,Supplier flood to paced line,1,Supplier estate floods,"Estates down 7 days in a storm year today, 9 by the 2050s",Climate cost model
+C2,Supplier flood to paced line,2,Parts stock runs out,2-7 days of stock; 25-45% of output waits on belt parts,Climate cost model assumption
+C2,Supplier flood to paced line,3,Line paced,"About 0.8 more output days lost today, 1.2 by the 2050s",Climate cost model
+C3,Heat to derating to drift,1,"Hot, humid days",Days above 40°C rise from 6 to 11 by the 2040s,ERA5 + seven CMIP6 models
+C3,Heat to derating to drift,2,Equipment derates,Transformers lose 0.4% capacity per °C above a 30°C daily average; chillers about 1.3% per °C,IEEE C57.96 via Schneider Electric; AHRI-based estimate
+C3,Heat to derating to drift,3,Precision drift,Thermal error is 40-70% of machine-tool error; not yet priced,NIST/UCRL thermal-error review; PMC 9315643
